@@ -14,4 +14,18 @@ _**Important Note: Use a minimum screen resolution of 1920x1080 for optimal view
 
 The following screen will appear after you run the above-mentioned file
 
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/GUI_Initial.png)
 
+Click the button "Select a Video File" to open the following window for selecting a previously opened file or open a new file.
+
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/select_video_file.png)
+
+If you click "Load New File", a new system generated window will appear to select a new video file.
+
+Once a successful selection of a video file is made the following GUI will appear after the file loading is complete. 
+
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/GUI_after_open.png)
+
+On the side of GUI a display window will appear showing the first 20 frames.
+
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/dsw_after_open.png)
