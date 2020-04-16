@@ -1,6 +1,6 @@
 # Welcome to the string_pulling_mouse_matlab wiki!
 
-## **Installation and Running**
+## **How to install and run the software?**
 
 Clone the GitHub folder and then run the following file in Matlab
 
@@ -8,7 +8,8 @@ Clone the GitHub folder and then run the following file in Matlab
 
 _The software was developed with Matlab 2016b but has been tested with Matlab2019b and works fine._
 
-## **Read the tutorial**
+## **Tutorial**
+
+The following screen will appear after you run the above-mentioned file
 
 
-<video src="video.mp4" width="320" height="200" controls preload></video>
