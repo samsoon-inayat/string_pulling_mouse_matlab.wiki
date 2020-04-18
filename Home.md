@@ -1,5 +1,13 @@
-Sample Video - Mouse String Pulling
-[Black Mouse 01](https://youtu.be/eia5UCzKoHI)
+# **Sample Videos of Mouse String Pulling**
 
-Sample Video - Kinematic Measures
-[Black Mouse 01](https://youtu.be/7mr3-uY8YRE)
+[Black Mouse 01 - Original Video](https://youtu.be/eia5UCzKoHI)
+
+[Black Mouse 01 - Tagged Video](https://youtu.be/7mr3-uY8YRE)
+
+
+
+[Swiss Webster Mouse 01 - Original Video](https://youtu.be/sVBQMODxTw8)
+
+[Swiss Webster Mouse 01 - Tagged Video](https://youtu.be/NPsjDKfrxFs)
+
+# [**Detailed Usage Instructions**](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/wiki/Detailed-Usage-Instructions)
