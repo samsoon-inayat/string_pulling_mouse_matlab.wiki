@@ -10,4 +10,6 @@
 
 [Swiss Webster Mouse 01 - Tagged Video](https://youtu.be/NPsjDKfrxFs)
 
-# [**Detailed Usage Instructions**](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/wiki/Detailed-Usage-Instructions)
+# **Detailed Usage Instructions**
+
+[Click Here](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/wiki/Detailed-Usage-Instructions)
