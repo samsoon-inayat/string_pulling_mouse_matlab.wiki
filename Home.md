@@ -1,2 +1,5 @@
+Sample Video - Mouse String Pulling
+[Black Mouse 01](https://youtu.be/eia5UCzKoHI)
 
-<video src="https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/Black_mouse_1.mp4" width="320" height="200" controls preload></video>
+Sample Video - Kinematic Measures
+[Black Mouse 01](https://youtu.be/7mr3-uY8YRE)
