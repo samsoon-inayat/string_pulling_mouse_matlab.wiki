@@ -13,3 +13,13 @@
 # **Detailed Usage Instructions**
 
 [Click Here](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/wiki/Detailed-Usage-Instructions)
+
+# **Sample Videos Demonstrating Generality of Software**
+
+[Black Mouse Demo - Original Video](https://youtu.be/QtBEBPuj1Ng)
+
+[Black Mouse Demo - Tagged Video](https://youtu.be/v-yeMO2bQEI)
+
+[Human Ball Catching/Throwing 01 - Original Video](https://youtu.be/lVziVu-Bgpk)
+
+[Human Ball Catching/Throwing 01 - Tagged Video](https://youtu.be/4TmyQNwK02A)
