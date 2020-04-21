@@ -16,9 +16,9 @@
 
 # **Sample Videos Demonstrating Generality of Software**
 
-[Black Mouse Demo - Original Video](https://youtu.be/QtBEBPuj1Ng)
+[Black Mouse Limb Clasping - Original Video](https://youtu.be/QtBEBPuj1Ng)
 
-[Black Mouse Demo - Tagged Video](https://youtu.be/v-yeMO2bQEI)
+[Black Mouse Limb Clasping - Tagged Video](https://youtu.be/v-yeMO2bQEI)
 
 [Human Ball Catching/Throwing 01 - Original Video](https://youtu.be/lVziVu-Bgpk)
 
