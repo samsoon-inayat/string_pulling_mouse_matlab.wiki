@@ -22,4 +22,4 @@
 
 [Human Ball Catching/Throwing 01 - Original Video](https://youtu.be/lVziVu-Bgpk)
 
-[Human Ball Catching/Throwing 01 - Tagged Video](https://youtu.be/4TmyQNwK02A)
+[Human Ball Catching/Throwing 01 - Tagged Video](https://youtu.be/aQTJN4WrZmM)
