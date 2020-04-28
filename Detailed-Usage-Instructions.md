@@ -6,7 +6,7 @@ Clone the GitHub folder and then run the following file in Matlab: **string_pull
 
 _The software was developed with Matlab 2016b but has been tested with Matlab2019b and works fine._
 
-_**Important Note: Use a minimum screen resolution of 1920x1080 for optimal viewing of the GUI window**_
+_**Important note: Use a minimum screen resolution of 1920x1080 for optimal viewing of the GUI window**_
 
 ## **Tutorial**
 ### **Initializing the software**
