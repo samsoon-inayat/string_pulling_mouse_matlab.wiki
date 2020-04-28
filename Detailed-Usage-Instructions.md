@@ -18,9 +18,9 @@ Click the button "Select a Video File" to open the following window for selectin
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/select_video_file.png)
 
-If you click "Load New File", a new system generated window will appear to select a new video file.
+If you select "Load New File", a new window will appear to select a new video file.
 
-Once a successful selection of a video file is made the following GUI will appear after the file loading is complete. 
+Once a video file is successfully selected, the following GUI will appear after file loading is complete. 
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/GUI_after_open.png)
 
