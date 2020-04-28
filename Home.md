@@ -14,7 +14,7 @@
 
 [Click Here](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/wiki/Detailed-Usage-Instructions)
 
-If you would like to be added to the email list of users please send a request to samsoon.inayat@gmail.com
+If you would like to be added to the email list of users for future correspondence regarding updates and changes, please contact samsoon dot inayat at gmail dot com
 
 # **Sample Videos Demonstrating Generality of Software**
 
