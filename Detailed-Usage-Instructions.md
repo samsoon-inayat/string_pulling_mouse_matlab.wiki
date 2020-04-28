@@ -11,7 +11,7 @@ _The software was developed with Matlab 2016b but has been tested with Matlab201
 _**Important Note: Use a minimum screen resolution of 1920x1080 for optimal viewing of the GUI window**_
 
 ## **Tutorial**
-
+### **Initializing the software**
 The following screen will appear after you run the above-mentioned file
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/GUI_Initial.png)
@@ -29,3 +29,5 @@ Once a successful selection of a video file is made the following GUI will appea
 On the side of GUI a display window will appear showing the first 20 frames.
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/dsw_after_open.png)
+
+### **Step-by-step instructions for analysis**
