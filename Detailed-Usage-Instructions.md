@@ -24,7 +24,7 @@ Once a successful selection of a video file is made the following GUI will appea
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/GUI_after_open.png)
 
-On the side of GUI a display window will appear showing the first 20 frames.
+Next to the GUI, a frames display window (FDW) will appear, showing the first 20 frames.
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/dsw_after_open.png)
 
