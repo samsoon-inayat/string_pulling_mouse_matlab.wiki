@@ -43,8 +43,7 @@ All frames in the FDW will be updated to reflect the selected ROI, as shown belo
 
 **Set Scale:** for translation of pixel measurements into real measurements (e.g., cm or mm), drag your cursor along an object or feature of known length/measure (in unit of interest, such as cm) in the frame, and specify the length/measure in the window that appears (second image below) after making this selection. Once complete, the “Set Scale” button will turn green. You may alter the selected scale by repeating this step.
 
-![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SetScale.png)
-![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SetScale2.png)
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SetScale.png) ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SetScale2.png)
 
 **Measure:** once a scale has been set with the “Set Scale” button, any object or feature in a frame may be measured for a result in the same units used to set scale (e.g., cm or mm). The result will be displayed in the MATLAB Command Window (where program outputs are displayed); the first and second numbers represent width and height, respectively.
 
@@ -122,40 +121,44 @@ Move on to the next body part/object under “2 – Select Colors,” and contin
 **3 – Find Zoom Window for Masks:**
 
 Click “Find Body Box” to automatically find the smallest box (area) that contains the animal’s body. 
-BodyBox
+
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/BodyBox.png)
 
 You may also click “Set Manually” to draw a rectangular region defining the body box. To modify the body box generated automatically, you may click “Change” to manually enter coordinates, or you may alter the margins using the inputs on the right side. When using “Change,” note that the first pair of numbers represents the x and y coordinates of the top left corner of the body box and that the second pair of numbers represents the bottom right corner of the body box; the origin is the top left corner of the frame. For example, in order to increase the width of the body box, one would decrease the first number and/or increase the third number. If margins are altered and are to your satisfaction, ensure that the “Overwrite” box is checked prior to clicking “Find Body Box” again. Selecting “Select for Display Window” will effectively replace the region defined earlier with the “Select Zoom” button with the body box found in this step (and reflect this change in the FDW).
 
 To find head boxes, first use “Test” to view the head box for a sample frame. 
 
-HeadBox
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/HeadBox.png)
 
 Based on this, alter the margin inputs on the right (under “Head,” not “Body”) and retest accordingly until the animal’s entire head is contained in the head box. 
 
-HeadBox4; HeadBox3
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/HeadBox4.png) ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/HeadBox3.png)
 
 Then, use “Find Head Boxes” to find the head boxes through the epoch.
 
-HeadBox5
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/HeadBox5.png)
 
 For both body boxes and head boxes, you may click on “Play” to view a frame-by-frame video of the epoch with frames cropped to the dimensions of the body box and/or head box. This can help verify that the body and head of the animal are visible in the body boxes and head boxes, respectively, for all frames in the epoch.
 
-**4 – Process: **
+# 
+**4 – Process:**
 
-Note 1: “Overwrite” must be selected whenever you wish to redo/reprocess something under “4 – Process.”
+1.  _Note:_ “Overwrite” must be selected whenever you wish to redo/reprocess something under “4 – Process.”
+2.  _Note:_ the functionality of the “Find Objects” subpanel is dependent on processing that must be completed under the “Mask Processing” subpanel first. However, the functionality of the “Whole-Body Assessment” subpanel is independent of both the “Mask Processing” and “Find Objects” subpanels.
 
-Note 2: the functionality of the “Find Objects” subpanel is dependent on processing that must be completed under the “Mask Processing” subpanel first. However, the functionality of the “Whole-Body Assessment” subpanel is independent of both the “Mask Processing” and “Find Objects” subpanels.
 Under the “Objects” heading select one of the five body parts/objects, and under the “Frames” heading select the frame(s) that you would like to process (find masks for, etc.). 
-Important note: masks must be found for the body parts/objects in the order shown (string first, then body, then ears, then nose, and, finally, hands).
-Process
+
+* _Important note:_ masks must be found for the body parts/objects in the order shown (string first, then body, then ears, then nose, and, finally, hands).
+
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/Process.png)
 
 Under “Mask Processing,” select the processing method (KNN, Range Search, or Grid Way) you would like to employ.
 
-Process2
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/Process2.png)
 
 Click “Find Mask” to find masks using the selected method.
 
-Process3
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/Process3.png)
 
 Experiment with the three available methods, as one may be better suited to your dataset. If Range Search is selected as the processing method, then you may specify a “Radius” under “Specs.” This radius is the Euclidian distance from a color in 3-D space (the three dimensions being RGB); the resulting sphere is the color range that the program will identify as the body part/object being processed; such a sphere is delineated around every original color selected for the body part/object in Step “2 – Select Colors.”
 
@@ -163,51 +166,58 @@ Use “Erase Mask” to erase masks from the frame(s) specified under “Frames.
 
 Once masks have been found, use “Find Object” to find computed masks/objects for the frame(s). 
 
-Process4; Process5
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/Process4.png) ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/Process5.png)
 
 When using “Find Object” on hands, hands in the first frame in the epoch/range must be selected manually (you may do this by right-clicking on the first frame). 
 
-Process6; Process7; Process8
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/Process6.png)
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/Process7.png)
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/Process8.png)
 
 Furthermore, it is advisable to stop processing immediately after an incorrect label to prevent errors from propagating through the remainder of frames and affecting accuracy. 
+
 Once objects are found, this will be reflected in the FDW.
 
-Process9
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/Process9.png)
 
 To correct an error, use “Find Manually.” You may select “Draw Region” prior to using “Find Manually” if you wish to manually draw a polygon around the body part/object of interest. If “Draw Region” is not selected, then you may simply draw a rectangle around (containing) the body part/object of interest, following which the program will identify the body part/object of interest using masks. When processing hands, you may alternatively select “Rectangle” prior to using “Find Manually;” this allows the drawing of a smaller rectangle for each hand such that each rectangles contains not a whole hand, but rather a subsection of a hand, which will define the location (coordinates) of the hand in the frame in question.
+
 Use “Erase Object” to erase computed masks/objects from the frame(s) specified under “Frames.”
+
 Use “Descriptive Stats” under “Find Objects” to view descriptive statistics based on computed masks/objects. The figures shown will also be saved as PDFs in the folder where the video file being analyzed is located – in the “pdfs” folder inside the “[video_filename]_processed_data” folder.
 
-DescriptiveStats
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/DescriptiveStats.png)
 
 Under “Whole-Body Assessment,” use “Estimate Motion” to perform optical flow analysis on the frame(s) specified under “Frames.” 
 
-OpticalFlow
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/OpticalFlow.png)
 
 Use “Descriptive Statistics” under “Whole-Body Assessment” to view descriptive statistics based on masks (as opposed to objects). 
 
 Use “Temporal Analysis” to quantify randomness (on the basis of color) along the temporal dimension (across the selected frame(s)) for every pixel. 
+
 Use “Find PCs” and “Find ICs” to perform principle component and independent component analyses, respectively. You may adjust the number of components in the box just off to the right.
+
 For the processes available under the “Whole-Body Assessment” and “Mask Processing” subpanels, computational/processing time can be reduced by enabling the “Reduce Image Size” option and specifying an image reduction factor; an image reduction factor of 4 is suggested as a starting point. Lower image reduction factors yield finer analysis but increase processing time as the trade-off. The lowest image reduction factor (i.e., that which produces the finest analysis and requires the greatest processing time) is 1. The image “Reduce Image Size” feature does not apply to finding objects.
 
-Tags: for selection of the features (body parts/objects) whose tags you would like to view in the FDW.
+**Tags:** for selection of the features (body parts/objects) whose tags you would like to view in the FDW.
 
-Display Areas: when selected, displays the areas corresponding to the ears, nose, or hands in the FDW as opposed to localized dots for the body part selected under “4 – Process.” In the example image below, “Display Areas” is checked while “Hands” are selected under “4 – Process.”
+**Display Areas:** when selected, displays the areas corresponding to the ears, nose, or hands in the FDW as opposed to localized dots for the body part selected under “4 – Process.” In the example image below, “Display Areas” is checked while “Hands” are selected under “4 – Process.”
 
-DisplayAreas
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/DisplayAreas.png)
 
-Display Masks: when selected, displays masks corresponding to the ears, nose, or hands in the FDW for the body part selected under “4 – Process.” In the example image below, “Display Masks” is checked while “Body” is selected under “4 – Process.”
+**Display Masks:** when selected, displays masks corresponding to the ears, nose, or hands in the FDW for the body part selected under “4 – Process.” In the example image below, “Display Masks” is checked while “Body” is selected under “4 – Process.”
 
-DisplayMasks
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/DisplayMasks.png)
 
-Display Object-Masks: when selected, displays computed masks/objects in the FDW for the body part selected under “4 – Process.” In the example image below, “Display Object-Masks” is checked while “Body” is selected under “4 – Process.”
+**Display Object-Masks:** when selected, displays computed masks/objects in the FDW for the body part selected under “4 – Process.” In the example image below, “Display Object-Masks” is checked while “Body” is selected under “4 – Process.”
 
-DisplayObjectMasks
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/DisplayObjectMasks.png)
 
 Note: “areas” and “computed masks/objects” are the same thing except for the fact that the former does not have fill (only the perimeter line of the area is displayed).
 
-Show Masks: in a separate window, displays masks of all body parts in selected frame.
+**Show Masks:** in a separate window, displays masks of all body parts in selected frame.
 
-ShowMasks
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/ShowMasks.png)
 
-Body, Smallest area to neglect: when finding computed masks/objects, high-density areas of the mask are identified and clustered together. If a cluster (as defined in the previous sentence) is equal to or smaller in size/area/number of constituent pixels than the value entered in this box, then it is discarded and will not be used to compute the computed mask/object.
+**Body, Smallest area to neglect:** when finding computed masks/objects, high-density areas of the mask are identified and clustered together. If a cluster (as defined in the previous sentence) is equal to or smaller in size/area/number of constituent pixels than the value entered in this box, then it is discarded and will not be used to compute the computed mask/object.
