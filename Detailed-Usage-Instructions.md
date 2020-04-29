@@ -29,3 +29,7 @@ Next to the GUI, a frames display window (FDW) will appear, showing the first 20
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/dsw_after_open.png)
 
 ### **Step-by-step instructions for analysis**
+
+**Select Zoom:** for viewing convenience in the frames display window (FDW), draw a rectangle around the region of interest (ROI) in the frame.
+
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SelectZoom.png)
