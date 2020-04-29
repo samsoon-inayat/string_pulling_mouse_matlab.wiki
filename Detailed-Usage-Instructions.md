@@ -10,7 +10,8 @@ _**Important note: Use a minimum screen resolution of 1920x1080 for optimal view
 
 ## **Tutorial**
 ### **Selecting a video file for analysis**
-The following screen will appear after you run the above-mentioned file
+
+The following screen will appear after you run the above-mentioned file.
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/GUI_Initial.png)
 
@@ -28,6 +29,7 @@ Next to the GUI, a frames display window (FDW) will appear, showing the first 20
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/dsw_after_open.png)
 
+***
 
 ### **Step-by-step analysis procedure**
 
@@ -35,18 +37,14 @@ Next to the GUI, a frames display window (FDW) will appear, showing the first 20
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SelectZoom.png)
 
-All frames in the FDW will be updated to reflect the selected ROI, and the “Select Zoom” button will turn green. 
+All frames in the FDW will be updated to reflect the selected ROI, as shown below (the “Select Zoom” button will also turn green). You may alter the selected ROI by using the “Reset Zoom” button.
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SelectZoom2.png)
 
-You may alter the selected ROI by using the “Reset Zoom” button.
-
-**Set Scale:** for translation of pixel measurements into real measurements (e.g., cm or mm), drag cursor along an object or feature of known length/measure (in unit of interest, such as cm) in the frame, and specify the length/measure in the window that appears after making this selection. 
+**Set Scale:** for translation of pixel measurements into real measurements (e.g., cm or mm), drag your cursor along an object or feature of known length/measure (in unit of interest, such as cm) in the frame, and specify the length/measure in the window that appears (second image below) after making this selection. Once complete, the “Set Scale” button will turn green. You may alter the selected scale by repeating this step.
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SetScale.png)
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SetScale2.png)
-
-Once complete, the “Set Scale” button will turn green. You may alter the selected scale by repeating this step.
 
 **Measure:** once a scale has been set with the “Set Scale” button, any object or feature in a frame may be measured for a result in the same units used to set scale (e.g., cm or mm). The result will be displayed in the MATLAB Command Window (where program outputs are displayed); the first and second numbers represent width and height, respectively.
 
@@ -56,6 +54,7 @@ Once complete, the “Set Scale” button will turn green. You may alter the sel
 
 **Rows/Cols:** you may change the number of rows and columns (and, thus, total frames) displayed in the FDW for viewing convenience. The FDW is set to display four rows and five columns (20 frames) by default.
 
+# 
 **1 – Select Epochs**
 
 Under “Start,” enter the frame number corresponding to the beginning of a string-pulling bout/event. 
@@ -66,37 +65,36 @@ Under “Stop” enter the frame number corresponding to the end of the string-p
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/Epoch2.png)
 
-You may specify multiple epochs (start/stop pairs) by clicking “Add row.” You may erase an epoch by clicking “Delete row.” 
+You may specify multiple epochs (start/stop pairs) by clicking “Add row.” You may erase an epoch by clicking “Delete row.” Clicking on any number in the epoch table will take you to that frame in the FDW. 
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/Epoch3.png)
 
-Clicking on any number in the epoch table will take you to that frame in the FDW.
-
+# 
 **2 – Select Colors:** 
 
 First, ensure that “Epoch” is selected under “4 – Process” under the heading “Frames.” 
 
-SelectColors
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SelectColors.png)
 
 Then, click on each of the five body parts/objects under “2 – Select Colors” to select the color range (CR) that applies to each. A new window will appear showing a frame in your epoch.
 
-SelectColors2
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SelectColors2.png)
 
 Left click and drag to create a rectangular region containing the body part/object in question (i.e., the body part/object that you just clicked on under “2 – Select Colors”; in the case of the example image below, we wanted to create a rectangular region containing the string). 
 
-SelectColors3
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SelectColors3.png)
 
 Color clusters comprising the rectangular region you selected will appear. Click on a cluster that represents the body part/object in question. 
 
-SelectColors4
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SelectColors4.png)
 
 The software will extrapolate a mask based on your selection (this will appear in the same window, to the right of the original frame/selection), and the colors in the cluster you just selected will be added to the CR corresponding to the body part/object in question (e.g., string in the example images below). At the same time, a new window will appear with a number of options.
 
-SelectColors5
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SelectColors5.png)
 
 Use “Add colors” to repeat the above process and add more colors to the CR applying to the body part/object in question (e.g., string in the example images below). For each frame, it is recommended that you repeat the “Add colors” process (i.e., select colors/clusters) until the calculated mask displayed to the right covers a significant majority of the body part/object in question (see image below, which shows a satisfactory mask for the string object). Moreover, it is recommended that you repeat this entire process in a minimum of three different frames in your epoch for each body part/object. This is to ensure sufficient generality of the CR for identifying the body part/object in all frames within your epoch.
 
-SelectColors8
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SelectColors8.png)
 
 Use “Remove colors” to remove the colors in the cluster you just selected from the CR applying to the body part/object in question (e.g., string in the example images provided). That is, “Add colors” and “Remove colors” are exactly opposite in function. This feature should be used if the CR applying to the body part/object in questions become too general (i.e., when calculated mask contains body parts/objects other than the one in question) to remove colors extraneous to the body part/object in question.
 
@@ -114,12 +112,13 @@ Use “Exit” to exit the color selection window(s).
 
 Once you have successfully completed specifying the CR for a body part/object, the button for that body part/object under “2 – Select Colors” will turn green. 
 
-SelectColors6
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SelectColors6.png)
 
 Move on to the next body part/object under “2 – Select Colors,” and continue this process until an appropriate CR has been specified for all five body parts/objects (all five buttons should appear green once this has been completed). 
 
-SelectColors7
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SelectColors7.png)
 
+# 
 **3 – Find Zoom Window for Masks:**
 
 Click “Find Body Box” to automatically find the smallest box (area) that contains the animal’s body. 
