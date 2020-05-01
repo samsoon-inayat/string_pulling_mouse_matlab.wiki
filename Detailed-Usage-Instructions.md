@@ -95,7 +95,9 @@ Use “Add colors” to repeat the above process and add more colors to the CR a
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SelectColors8.png)
 
-Use “Remove colors” to remove the colors in the cluster you just selected from the CR applying to the body part/object in question (e.g., string in the example images provided). That is, “Add colors” and “Remove colors” are exactly opposite in function. This feature should be used if the CR applying to the body part/object in questions become too general (i.e., when calculated mask contains body parts/objects other than the one in question) to remove colors extraneous to the body part/object in question.
+Use “Remove colors” to remove the colors in the cluster you just selected from the CR applying to the body part/object in question (e.g., string in the example images provided). That is, “Add colors” and “Remove colors” are exactly opposite in function. This feature should be used if the CR applying to the body part/object in questions become too general (i.e., when calculated mask contains body parts/objects other than the one in question) to remove colors extraneous to the body part/object in question. While removing colors, the user has to enter a threshold value (see picture below) which defines the Euclidean distance of colors/points from the chosen colors to be removed. Larger the threshold value more pixels with colors closer to the chosen color value will be removed.
+
+![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/remove_color_threshold.png)
 
 To increase or decrease the number of color clusters (subdivisions) a selected region is divided into for using “Add colors” or “Remove colors,” use “Edit Number of Clusters (n),” where n represents the current number of color clusters/subdivisions that each rectangular selection will be subdivided into.
 
