@@ -45,7 +45,7 @@ All frames in the FDW will be updated to reflect the selected ROI, as shown belo
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SetScale.png) ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SetScale2.png)
 
-**Measure:** once a scale has been set with the “Set Scale” button, any object or feature in a frame may be measured for a result in the same units used to set scale (e.g., cm or mm). The result will be displayed in the MATLAB Command Window (where program outputs are displayed); the first and second numbers represent width and height, respectively.
+**Measure:** once a scale has been set with the “Set Scale” button, any object or feature in a frame may be measured for a result in the same units used to set scale (e.g., cm or mm). The result will be displayed in the MATLAB Command Window (where program outputs are displayed); the first and second numbers represent pixels and length in chosen units, respectively.
 
 **Measure String Thickness:** drag cursor across string to record string thickness; this is used later on for other functionalities of the software.
 
