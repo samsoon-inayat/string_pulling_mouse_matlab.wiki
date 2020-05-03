@@ -1,5 +1,7 @@
 # Welcome to the string_pulling_mouse_matlab wiki!
 
+# **Tutorials**
+
 ## **Installing and running the software**
 
 Clone the GitHub folder and then run the following file in Matlab: **string_pulling_behavior_analytics.m**
@@ -8,7 +10,17 @@ _The software was developed with Matlab 2016b but has been tested with Matlab201
 
 _**Important note: Use a minimum screen resolution of 1920x1080 for optimal viewing of the GUI window**_
 
-## **Tutorial**
+## **Video Tutorial**
+
+[Click here](https://youtu.be/W8jcvt9Zs6A)
+
+Prepared by Surjeet Singh
+
+
+## **Text Tutorial**
+
+Prepared by Arashk Ghasroddashti
+
 ### **Selecting a video file for analysis**
 
 The following screen will appear after you run the above-mentioned file.
