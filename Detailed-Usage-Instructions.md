@@ -12,7 +12,9 @@ _**Important note: Use a minimum screen resolution of 1920x1080 for optimal view
 
 ## **Video Tutorial**
 
-[Click here](https://youtu.be/W8jcvt9Zs6A)
+[Click here](https://www.youtube.com/watch?v=7Nvk5r2kNpA)
+
+<!--(https://youtu.be/W8jcvt9Zs6A)-->
 
 Prepared by Surjeet Singh
 
