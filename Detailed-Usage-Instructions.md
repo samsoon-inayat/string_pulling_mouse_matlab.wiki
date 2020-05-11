@@ -67,6 +67,8 @@ All frames in the FDW will be updated to reflect the selected ROI, as shown belo
 
 **Rows/Cols:** you may change the number of rows and columns (and, thus, total frames) displayed in the FDW for viewing convenience. The FDW is set to display four rows and five columns (20 frames) by default.
 
+**Properties:** you may change the visual appearance of the FDW - alter the color of tags, frame numbers, etc.
+
 # 
 **1 – Select Epochs**
 
@@ -132,6 +134,8 @@ Once you have successfully completed specifying the CR for a body part/object, t
 Move on to the next body part/object under “2 – Select Colors,” and continue this process until an appropriate CR has been specified for all five body parts/objects (all five buttons should appear green once this has been completed). 
 
 ![](https://github.com/samsoon-inayat/string_pulling_mouse_matlab/blob/master/StringPullingMouse_4_0/Help/GitHub_Wiki_Resources/SelectColors7.png)
+
+The "**Import**" button allows the use of CRs defined previously (in the processing of another video) to be used in the processing of the current video. This feature should only be used when the videos - i.e., (1) the video whose CRs are being imported and (2) the video that is currently being processed - were filmed in substantially similar environments (same lighting, camera angle, etc.) and with the same animal. If this feature is used otherwise, the CRs being imported will be unlikely to apply to the video being processed.
 
 # 
 **3 – Find Zoom Window for Masks:**
