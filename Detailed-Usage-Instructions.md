@@ -1,5 +1,7 @@
 # Welcome to the string_pulling_mouse_matlab wiki!
 
+### _**Important note: Use a minimum screen resolution of 1920x1080 for optimal viewing of the GUI window (If you change screen resolution you might have to restart Matlab for proper functioning of GUI)**_**
+
 # **Tutorials**
 
 ## **Installing and running the software**
@@ -8,7 +10,6 @@ Clone the GitHub folder and then run the following file in Matlab: **string_pull
 
 _The software was developed with Matlab 2016b but has been tested with Matlab2019b and works fine._
 
-_**Important note: Use a minimum screen resolution of 1920x1080 for optimal viewing of the GUI window**_
 
 ## **Video Tutorial**
 
