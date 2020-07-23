@@ -1,3 +1,5 @@
+### _**Important note: Use a minimum screen resolution of 1920x1080 for optimal viewing of the GUI window (If you change screen resolution you might have to restart Matlab for proper functioning of GUI)**_
+
 # **Sample Videos of Mouse String Pulling**
 
 [Black Mouse 01 - Original Video](https://youtu.be/eia5UCzKoHI)
